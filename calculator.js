@@ -111,7 +111,7 @@ function evaluateExpression(input){
 	s = s.replace(/(\d+(?:\.\d+)?|\([^)]*\))\^(\d+(?:\.\d+)?|\([^)]*\))/g, 'Math.pow($1,$2)')
 
 	// Prevent any characters other than numbers, operators, parentheses, Math, trunc, pow, decimal
-	if(/[^0-9+\-*/().% Mathtruncpow]/.test(s)){
+	if(/[^0-9+\-*/(),.\% Mathtruncpow]/.test(s)){
 		throw new Error('Invalid characters')
 	}
 
